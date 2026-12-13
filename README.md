@@ -1,5 +1,9 @@
 # Animation Christmas Ascii
 
+The Christmas animations are created entirely from ASCII text characters written in Python.
+
+---
+
 Tác giả: dwcminh.ascii
 
 Github: [dwcminh](https://github.com/dwcminh)
