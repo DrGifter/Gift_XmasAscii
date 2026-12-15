@@ -14,8 +14,6 @@ Xem thêm: [https://github.com/dwcminh/ascii-art.git](https://github.com/dwcminh
 
 Cài đặt các thư viện: numpy và pygame
 
-<img width="1920" height="1080" alt="image" src="https://i.postimg.cc/MT7s5k9z/Xmas-Ascii.gif" />
-
 ---
 >Nếu cảm thấy thích thú, bạn có thể ủng hộ mình thông qua tài khoản này, để mình có thêm động lực tạo ra nhiều thứ hay hơn
 
